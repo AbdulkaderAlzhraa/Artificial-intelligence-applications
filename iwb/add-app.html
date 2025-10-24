@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إضافة تطبيق جديد</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="myfunction.js"></script>
+
+</head>
+<body>
+
+<header>
+    <h1>إضافة تطبيق جديد</h1>
+    <nav>
+        <ul>
+            <li><a href="home.html">المنزل</a></li>
+            <li><a href="aboutus.html">من نحن</a></li>
+            <li><a href="apps.html">التطبيقات</a></li>
+            <li><a href="add-app.html" class="active">إضافة تطبيق</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2 style="text-align:center;">نموذج إدخال معلومات التطبيق</h2>
+
+        <form id="addAppForm" onsubmit="return validateAndSend();">
+
+            <div class="form-field full-width">
+                <label for="appName">اسم التطبيق:</label>
+                <input type="text" id="appName" name="appName" placeholder="أدخل اسم التطبيق" class="input-field">
+            </div>
+
+            <div class="form-field full-width">
+                <label for="companyName">الشركة المصنعة:</label>
+                <input type="text" id="companyName" name="companyName" placeholder="أدخل اسم الشركة" class="input-field">
+            </div>
+
+            <div class="form-field full-width">
+                <label for="website">الموقع الإلكتروني:</label>
+                <input type="url" id="website" name="website" placeholder="https://example.com" class="input-field">
+            </div>
+
+            <div class="form-field">
+                <label>هل التطبيق مجاني؟</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="isFree" value="نعم"> نعم</label>
+                    <label><input type="radio" name="isFree" value="لا"> لا</label>
+                </div>
+            </div>
+
+            <div class="form-field full-width">
+                <label for="usageField">مجال الاستخدام:</label>
+                <select id="usageField" name="usageField" class="input-field">
+                    <option value="">-- اختر المجال --</option>
+                    <option value="E-commerce">E-commerce</option>
+                    <option value="Education">Education</option>
+                    <option value="Security">Security</option>
+                    <option value="Healthcare">Healthcare</option>
+                    <option value="Data Analysis">Data Analysis</option>
+                </select>
+            </div>
+
+            <div class="form-field full-width">
+                <label for="description">شرح مختصر:</label>
+                <textarea id="description" name="description" rows="4" class="input-field" placeholder="اكتب وصفًا مختصرًا عن التطبيق"></textarea>
+            </div>
+
+            <div class="form-field center">
+                <button type="submit" class="submit-button">إرسال</button>
+            </div>
+
+        </form>
+
+        <p id="errorMessage" class="error-message"></p>
+    </section>
+</main>
+<script src="add-app.js"></script>
+</body>
+</html>

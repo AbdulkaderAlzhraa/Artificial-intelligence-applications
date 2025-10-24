@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التطبيقات</title>
+    <link rel="stylesheet" href="style.css">
+        <script src="myfunction.js"></script>
+
+</head>
+<body>
+<header>
+    <h1>التطبيقات</h1>
+    <nav>
+        <ul>
+            <li><a href="home.html">المنزل</a></li>
+            <li><a href="aboutus.html">من نحن</a></li>
+            <li><a href="apps.html" class="active">التطبيقات</a></li>
+            <li><a href="add-app.html" >إضافة تطبيق</a></li>
+
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>قائمة التطبيقات</h2>
+        <form id="book-form">
+            <table id="booksTable">
+                <thead>
+                <tr>
+                    <th>اسم التطبيق</th>
+                    <th>اسم الشركة المطورة</th>
+                    <th>مجال الاستخدام</th>
+                    <th>إظهار التفاصيل</th>
+                    <th>مجاني</th>
+                </tr>
+                </thead>
+                <tbody>
+                
+                <tr>
+                    <td>VisionAI</td>
+                    <td>شركة الذكاء المتقدم (Advanced AI Company)</td>
+                    <td>التعرف على الصور وتحليل المحتوى البصري</td>
+                    <td><input type="checkbox" onclick="toggleDetails(this, 'details1')"></td>
+                    <td><input type="radio" name="bookSelect" value="1"></td>
+                </tr>
+                <tr id="details1" class="details-row">
+                    <td colspan="5">
+                        <div class="app-details">
+                            <b>عنوان الموقع الالكتروني:</b>
+                            <p>www.advancedai-tech.com</p>
+                            <b>شرح مختصر:</b>
+                            <p>هو تطبيق ذكي يستخدم تقنيات الرؤية الحاسوبية والذكاء الاصطناعي لتحليل الصور وتحديد العناصر داخلها بدقة عالية. يُستخدم في مجالات مثل الأمن، الطب، والتعليم، ويتيح للمستخدمين رفع الصور والحصول على تقارير فورية حول محتواها.</p>
+                            
+                            <div class="app-media">
+                                <div class="app-logo">
+                                    <figure>
+                                        <img src="images/VisionAI.jpg" alt="لوغو تطبيق VisionAI">
+                                        <figcaption>لوغو التطبيق</figcaption>
+                                    </figure>
+                                </div>
+                                <div class="app-audio">
+                                    <figure>
+                                        <audio controls class="audio-player">
+                                            <source src="audio/VisionAI.mp3" type="audio/mpeg">
+                                            <source src="audio/VisionAI.ogg" type="audio/ogg">
+                                            المتصفح الخاص بك لا يدعم تشغيل الملفات الصوتية.
+                                        </audio>
+                                        <figcaption>تعريف صوتي عن تطبيق VisionAI</figcaption>
+                                    </figure>
+                                </div>
+                            </div>
+                            
+                            <figure class="app-sample-image">
+                                <img src="images/1-2.webp" alt="صورة توضيحية لتطبيق VisionAI">
+                                <figcaption>الجزء الثاني: يتضمن 52 موضوعًا في تطوير الذات وأخطاء التفكير وعلاقتنا مع الناس.</figcaption>
+                            </figure>
+                        </div>
+                    </td>
+                </tr>
+                
+                
+                <tr>
+                    <td>EduMind AI</td>
+                    <td>شركة الذكاء المتقدم (Advanced AI Company)</td>
+                    <td>التعليم الذكي وتحليل أداء الطلاب</td>
+                    <td><input type="checkbox" onclick="toggleDetails(this, 'details2')"></td>
+                    <td><input type="radio" name="bookSelect" value="2"></td>
+                </tr>
+                <tr id="details2" class="details-row">
+                    <td colspan="5">
+                        <div class="app-details">
+                            <b>عنوان الموقع الالكتروني:</b>
+                            <p>www.smartai.com</p>
+                            <b>شرح مختصر:</b>
+                            <p>هو تطبيق تعليمي ذكي يستخدم تقنيات الذكاء الاصطناعي لتقديم محتوى مخصص لكل طالب حسب مستواه. يساعد المعلمين على تتبع تقدم الطلاب، ويوفر توصيات تعليمية ذكية لتحسين الفهم والنتائج</p>
+                            
+                            <div class="app-media">
+                                <div class="app-logo">
+                                    <figure>
+                                        <img src="images/EduMind AI.webp" alt="لوغو تطبيق EduMind AI">
+                                        <figcaption>لوغو التطبيق</figcaption>
+                                    </figure>
+                                </div>
+                                <div class="app-audio">
+                                    <figure>
+                                        <audio controls class="audio-player">
+                                            <source src="audio/EduMindAI.mp3" type="audio/mpeg">
+                                            <source src="audio/EduMindAI.ogg" type="audio/ogg">
+                                            المتصفح الخاص بك لا يدعم تشغيل الملفات الصوتية.
+                                        </audio>
+                                        <figcaption>تعريف صوتي عن تطبيق EduMind AI</figcaption>
+                                    </figure>
+                                </div>
+                            </div>
+                            
+                            <figure class="app-sample-image">
+                                <img src="images/2-2.webp" alt="صورة توضيحية لتطبيق EduMind AI">
+                            </figure>
+                        </div>
+                    </td>
+                </tr>
+                
+                
+                <tr>
+                    <td>SecureMind AI</td>
+                    <td>شركة الذكاء المتقدم (Advanced AI Company)</td>
+                    <td>الأمن الذكي وتحليل الفيديو</td>
+                    <td><input type="checkbox" onclick="toggleDetails(this, 'details3')"></td>
+                    <td><input type="radio" name="bookSelect" value="3"></td>
+                </tr>
+                <tr id="details3" class="details-row">
+                    <td colspan="5">
+                        <div class="app-details">
+                            <b>عنوان الموقع الالكتروني:</b>
+                            <p>www.securemind-ai.com</p>
+                            <b>شرح مختصر:</b>
+                            <p>هو تطبيق ذكي يستخدم تقنيات التعرف على الوجوه وتحليل الفيديوهات لرصد السلوكيات غير الطبيعية في الوقت الحقيقي. يُستخدم في أنظمة المراقبة الأمنية للمؤسسات والمباني الحساسة، ويوفر تنبيهات فورية عند اكتشاف أي نشاط مشبوه</p>
+                            
+                            <div class="app-media">
+                                <div class="app-logo">
+                                    <figure>
+                                        <img src="images/SecureMind AI.jpg" alt="لوغو تطبيق SecureMind AI">
+                                        <figcaption>لوغو التطبيق</figcaption>
+                                    </figure>
+                                </div>
+                                <div class="app-audio">
+                                    <figure>
+                                        <audio controls class="audio-player">
+                                            <source src="audio/SecureMindAI.mp3" type="audio/mpeg">
+                                            <source src="audio/SecureMindAI.ogg" type="audio/ogg">
+                                            المتصفح الخاص بك لا يدعم تشغيل الملفات الصوتية.
+                                        </audio>
+                                        <figcaption>تعريف صوتي عن تطبيق SecureMind AI</figcaption>
+                                    </figure>
+                                </div>
+                            </div>
+                            
+                            <figure class="app-sample-image">
+                                <img src="images/3-3.jpg" alt="صورة توضيحية لتطبيق SecureMind AI">
+                                <figcaption>رحلات السندباد السبع</figcaption>
+                            </figure>
+                        </div>
+                    </td>
+                </tr>
+                
+            
+                <tr>
+                    <td>DataPulse AI</td>
+                    <td>شركة نوفا للذكاء الاصطناعي (Nova AI Solutions)</td>
+                    <td>تحليل البيانات واتخاذ القرارات الذكية</td>  
+                    <td><input type="checkbox" onclick="toggleDetails(this, 'details4')"></td>
+                    <td><input type="radio" name="bookSelect" value="4"></td>
+                </tr>
+                <tr id="details4" class="details-row">
+                    <td colspan="5">
+                        <div class="app-details">
+                            <b>عنوان الموقع الالكتروني:</b>
+                            <p>www.datapulse-ai.com</p>
+                            <b>شرح مختصر:</b>
+                            <p>هو تطبيق مخصص لتحليل البيانات الضخمة باستخدام تقنيات التعلم الآلي. يساعد الشركات على استخراج الأنماط، التنبؤ بالاتجاهات، وتحسين قرارات الأعمال بناءً على بيانات واقعية. يُستخدم في مجالات مثل التسويق، التمويل، وإدارة العمليات</p>
+                            
+                            <div class="app-media">
+                                <div class="app-logo">
+                                    <figure>
+                                        <img src="images/DataPulse AI.jpg" alt="لوغو تطبيق DataPulse AI">
+                                        <figcaption>لوغو التطبيق</figcaption>
+                                    </figure>
+                                </div>
+                                <div class="app-audio">
+                                    <figure>
+                                        <audio controls class="audio-player">
+                                            <source src="audio/DataPulseAI.mp3" type="audio/mpeg">
+                                            <source src="audio/DataPulseAI.ogg" type="audio/ogg">
+                                            المتصفح الخاص بك لا يدعم تشغيل الملفات الصوتية.
+                                        </audio>
+                                        <figcaption>تعريف صوتي عن تطبيق DataPulse AI</figcaption>
+                                    </figure>
+                                </div>
+                            </div>
+                            
+                            <figure class="app-sample-image">
+                                <img src="images/4-3.webp" alt="صورة توضيحية لتطبيق DataPulse AI">
+                                <figcaption>ياسمين أبيض</figcaption>
+                            </figure>
+                        </div>
+                    </td>
+                </tr>
+                
+    
+                <tr>
+                    <td>VoiceFlow AI</td>
+                    <td>شركة فلو تك للأنظمة الذكية (FlowTech Smart Systems)</td>
+                    <td>المساعدات الصوتية والتفاعل الصوتي الذكي</td>
+                    <td><input type="checkbox" onclick="toggleDetails(this, 'details5')"></td>
+                    <td><input type="radio" name="bookSelect" value="5"></td>
+                </tr>
+                <tr id="details5" class="details-row">
+                    <td colspan="5">
+                        <div class="app-details">
+                            <b>عنوان الموقع الالكتروني:</b>
+                            <p>www.voiceFlow-ai.com</p>
+                            <b>شرح مختصر:</b>
+                            <p>هو تطبيق ذكي يتيح للمستخدمين التفاعل مع الأجهزة والتطبيقات باستخدام الأوامر الصوتية الطبيعية. يستخدم تقنيات معالجة اللغة الطبيعية (NLP) لفهم الكلام وتحويله إلى أوامر دقيقة، ويُستخدم في المنازل الذكية، وخدمة العملاء، والمساعدات الشخصية</p>
+                            
+                            <div class="app-media">
+                                <div class="app-logo">
+                                    <figure>
+                                        <img src="images/VoiceFlow AI.png" alt="لوغو تطبيق VoiceFlow AI">
+                                        <figcaption>لوغو التطبيق</figcaption>
+                                    </figure>
+                                </div>
+                                <div class="app-audio">
+                                    <figure>
+                                        <audio controls class="audio-player">
+                                            <source src="audio/VoiceFlowAI.mp3" type="audio/mpeg">
+                                            <source src="audio/VoiceFlowAI.ogg" type="audio/ogg">
+                                            المتصفح الخاص بك لا يدعم تشغيل الملفات الصوتية.
+                                        </audio>
+                                        <figcaption>تعريف صوتي عن تطبيق VoiceFlow AI</figcaption>
+                                    </figure>
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+            <div class="buttons-container">
+  <button type="button" id="continueButton" class="main-button" onclick="showForm()">متابعة</button>
+  <button type="button" id="resetButton" class="main-button" onclick="resetApps()">إعادة</button>
+</div>
+
+    </section>
+</main>
+
+
+
+
+
+
+<script>
+    window.onload = function() {
+    const apps = JSON.parse(localStorage.getItem("appsList")) || [];
+    const tableBody = document.querySelector("#booksTable tbody");
+
+    apps.forEach((app, index) => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+            <td>${app.appName}</td>
+            <td>${app.companyName}</td>
+            <td>${app.usageField}</td>
+            <td><input type="checkbox" onclick="toggleDetails(this, 'custom${index}')"></td>
+            <td>${app.isFree}</td>
+        `;
+        tableBody.appendChild(row);
+
+        // صف التفاصيل
+        const detailsRow = document.createElement("tr");
+        detailsRow.id = `custom${index}`;
+        detailsRow.className = "details-row";
+        detailsRow.innerHTML = `
+            <td colspan="5">
+                <b>عنوان الموقع الإلكتروني:</b>
+                <p>${app.website}</p>
+                <b>شرح مختصر:</b>
+                <p>${app.description}</p>
+            </td>
+        `;
+        tableBody.appendChild(detailsRow);
+    });
+};
+
+    // دالة لإعادة الوضع الافتراضي للتطبيقات
+function resetApps() {
+    if (confirm("هل أنت متأكد أنك تريد إعادة التطبيقات إلى الوضع الافتراضي؟")) {
+        // إزالة أي تطبيقات محفوظة في localStorage
+        localStorage.removeItem("appsList");
+        
+        // إعادة تحميل الصفحة لتحديث الجدول
+        location.reload();
+    }
+}
+
+    function toggleDetails(checkbox, detailsId) {
+        const detailsRow = document.getElementById(detailsId);
+        if (checkbox.checked) {
+            detailsRow.style.display = 'table-row';
+        } else {
+            detailsRow.style.display = 'none';
+        }
+    }
+    
+    
+    function showForm() {
+        document.getElementById('show1').classList.remove('hidden');
+    }
+    
+    
+    function validateForm() {
+        const name = document.forms["myform"]["name"].value;
+        const idNumber = document.forms["myform"]["ID_number"].value;
+        const date = document.forms["myform"]["date"].value;
+        const phone = document.forms["myform"]["phone"].value;
+        const email = document.forms["myform"]["email"].value;
+        
+        if (name === "" || idNumber === "" || date === "" || phone === "" || email === "") {
+            alert("يرجى ملء جميع الحقول المطلوبة");
+            return false;
+        }
+        
+        
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email)) {
+            alert("يرجى إدخال بريد إلكتروني صحيح");
+            return false;
+        }
+        
+        alert("تم إرسال النموذج بنجاح!");
+        return true;
+    }
+</script>
+</body>
+</html>
